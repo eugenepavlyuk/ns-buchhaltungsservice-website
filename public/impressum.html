@@ -8,24 +8,25 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#1d3f72">
+<meta name="theme-color" content="#0d1015">
+<meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
-<header class="top">
+<header class="top scrolled" id="top">
   <div class="wrap">
-    <a class="logo" href="index.html"><b>NS</b><span>NS Buchhaltungsservice<small>Hallbergmoos</small></span></a>
+    <a class="brand" href="index.html" aria-label="NS Buchhaltungsservice, zur Startseite"><span class="mono">NS</span><span class="word">Buchhaltungsservice</span></a>
     <nav class="main" aria-label="Hauptnavigation">
-      <a class="btn btn-primary" href="index.html#kontakt">Angebot anfragen</a>
+      <a class="nav-cta" href="index.html#kontakt">Kontakt</a>
     </nav>
   </div>
 </header>
 
 <main class="legal-page">
   <div class="wrap">
-    <span class="eyebrow">Rechtliches</span>
+    <p class="kicker">Rechtliches</p>
     <h1>Impressum</h1>
 
     <h2>Angaben gemäß § 5 DDG</h2>
@@ -47,7 +48,7 @@
 
     <h2>Berufsbezeichnung und Tätigkeitsumfang</h2>
     <p>Steuerfachangestellte und geprüfte Steuerfachwirtin (verliehen in der Bundesrepublik Deutschland)</p>
-    <p>Die Tätigkeit erfolgt im Rahmen von § 6 Nr. 4 Steuerberatungsgesetz (StBerG) und umfasst das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und das Fertigen der Lohnsteuer-Anmeldungen. Eine Steuerberatung, die Erstellung von Umsatzsteuer-Voranmeldungen, Jahresabschlüssen oder Steuererklärungen findet nicht statt.</p>
+    <p>Die Tätigkeit erfolgt im Rahmen von § 6 Nr. 4 Steuerberatungsgesetz (StBerG) und umfasst das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und das Fertigen der Lohnsteuer-Anmeldungen. Eine Steuerberatung, die Erstellung von Jahresabschlüssen oder Steuererklärungen findet nicht statt.</p>
 
     <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
     <p>Tanja Lubimenko, Anschrift wie oben</p>
@@ -57,10 +58,11 @@
   </div>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <div class="links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="index.html">Startseite</a></div>
-    <p>© 2026 NS Buchhaltungsservice · Hallbergmoos</p>
+    <a class="brand" href="index.html"><span class="mono">NS</span><span class="word">Buchhaltungsservice</span></a>
+    <nav class="foot-links" aria-label="Fußzeile"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="index.html">Startseite</a></nav>
+    <p class="copy-line">© 2026 NS Buchhaltungsservice · Hallbergmoos</p>
   </div>
 </footer>
 

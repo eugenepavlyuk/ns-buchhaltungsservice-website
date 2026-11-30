@@ -2,6 +2,23 @@
   const $ = id => document.getElementById(id);
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Kopfzeile bekommt beim Scrollen einen Hintergrund
+  const top = document.getElementById('top');
+  if (top) {
+    const onScroll = () => top.classList.toggle('scrolled', window.scrollY > 24);
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  }
+
+  // Elemente beim Scrollen sanft einblenden
+  const items = document.querySelectorAll('.reveal');
+  if (!reduce && 'IntersectionObserver' in window && items.length) {
+    document.documentElement.classList.add('js');
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(el => io.observe(el));
+  }
+
   // Fristenkalender
   const key = d => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
   const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
@@ -36,7 +53,7 @@
     return d;
   }
   const WD = ['So','Mo','Di','Mi','Do','Fr','Sa'];
-  const show = (el, d) => { el.innerHTML = '<b>' + d.getDate() + '.</b>' + WD[d.getDay()] + ', ' + d.toLocaleDateString('de-DE', { month: 'short' }); };
+  const show = (el, d) => { el.innerHTML = '<b>' + d.getDate() + '.</b>' + WD[d.getDay()] + ' · ' + d.toLocaleDateString('de-DE', { month: 'short' }).replace('.', ''); };
 
   const monthOut = $('month');
   if (monthOut) {
