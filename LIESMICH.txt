@@ -15,8 +15,6 @@ Struktur
 
 Noch zu ergänzen (blau gestrichelt markiert, class="ph"):
   - USt-IdNr. bzw. Kleinunternehmerregelung (impressum.html)
-  - Turnstile Site Key (index.html, data-sitekey="TURNSTILE_SITE_KEY")
-  - Empfänger-Postfach MAIL_TO (worker/contact.js)
 
 Kontaktformular: Versand über worker/contact.js (Cloudflare Worker) mit
 Brevo, Spamschutz mit Cloudflare Turnstile. Benötigt beim Worker unter

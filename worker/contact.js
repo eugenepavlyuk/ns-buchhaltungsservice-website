@@ -7,7 +7,7 @@
 //   MAIL_FROM         Absender, Standard: kontakt@ns-buchhaltungsservice.de (Domain muss in Brevo verifiziert sein)
 
 // Empfänger ist fest im Code – das Formular kann an niemanden sonst senden.
-const MAIL_TO = 'info@ns-buchhaltungsservice.de'; // TODO: echtes Postfach von Tanja eintragen
+const MAIL_TO = 'kontakt@ns-buchhaltungsservice.de';
 const DEFAULT_FROM = 'kontakt@ns-buchhaltungsservice.de';
 
 const TOPICS = [
