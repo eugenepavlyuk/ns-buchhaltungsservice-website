@@ -14,8 +14,7 @@ Struktur
   wrangler.jsonc          Worker-Konfiguration
 
 Noch zu ergänzen (blau gestrichelt markiert, class="ph"):
-  - Qualifikation (index.html, Über mich)
-  - USt-IdNr. bzw. Kleinunternehmerregelung, Berufsbezeichnung (impressum.html)
+  - USt-IdNr. bzw. Kleinunternehmerregelung (impressum.html)
   - Turnstile Site Key (index.html, data-sitekey="TURNSTILE_SITE_KEY")
   - Empfänger-Postfach MAIL_TO (worker/contact.js)
 

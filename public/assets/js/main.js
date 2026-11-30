@@ -2,21 +2,6 @@
   const $ = id => document.getElementById(id);
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Hero-Zähler
-  const tgt = document.querySelector('[data-count]');
-  if (tgt) {
-    const end = parseInt(tgt.dataset.count, 10);
-    if (reduce) tgt.textContent = end;
-    else {
-      const t0 = performance.now() + 700, dur = 1400;
-      (function tick(now){
-        const p = Math.min(1, Math.max(0, (now - t0) / dur));
-        tgt.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
-        if (p < 1) requestAnimationFrame(tick);
-      })(performance.now());
-    }
-  }
-
   // Fristenkalender
   const key = d => d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
   const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
