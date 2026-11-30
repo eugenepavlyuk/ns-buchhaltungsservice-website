@@ -1,0 +1,29 @@
+NS Buchhaltungsservice – Webseite (Entwurf)
+===========================================
+
+Öffnen: public/index.html per Doppelklick im Browser öffnen.
+
+Struktur
+  public/                 Alles, was veröffentlicht wird
+    index.html            Seite
+    impressum.html, datenschutz.html
+    assets/css/style.css  Design (Farben oben unter :root)
+    assets/js/main.js     Animationen, Fristenkalender, Formular
+    assets/img/           portrait.jpg, avatar.jpg
+  worker/                 Cloudflare Worker: /api/contact (Formularversand)
+  wrangler.jsonc          Worker-Konfiguration
+
+Noch zu ergänzen (blau gestrichelt markiert, class="ph"):
+  - Qualifikation (index.html, Über mich)
+  - USt-IdNr. bzw. Kleinunternehmerregelung, Berufsbezeichnung (impressum.html)
+  - Turnstile Site Key (index.html, data-sitekey="TURNSTILE_SITE_KEY")
+  - Empfänger-Postfach MAIL_TO (worker/contact.js)
+
+Kontaktformular: Versand über worker/contact.js (Cloudflare Worker) mit
+Brevo, Spamschutz mit Cloudflare Turnstile. Benötigt beim Worker unter
+Settings → Variables and Secrets die Secrets BREVO_API_KEY (xkeysib-…)
+und TURNSTILE_SECRET. Absender-Domain ns-buchhaltungsservice.de muss in
+Brevo verifiziert sein.
+
+Schriften sind lokal eingebunden (assets/fonts, assets/css/fonts.css) –
+keine Verbindung zu Google Fonts.
